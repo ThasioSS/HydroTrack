@@ -1,0 +1,20 @@
+moduledependenciestarget: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/SDKSettings.json \
+  /Users/nicolasbmafra/Documents/hydro/hydrotrack/build/macos/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-EUIN9KGSQMXPRKYMCEOWL0TD8.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/module.modulemap \
+  /Users/nicolasbmafra/Documents/hydro/hydrotrack/build/macos/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreServices-70WFMLQGN63EX2QU5ZTGHTA01.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include/DarwinFoundation2.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/CoreFoundation.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/CoreServices.framework/Modules/module.modulemap \
+  /Users/nicolasbmafra/Documents/hydro/hydrotrack/build/macos/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-1E1HNXK4XI1U4RQV3R06AVRIB.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/CoreGraphics.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/CoreText.framework/Modules/module.modulemap \
+  /Users/nicolasbmafra/Documents/hydro/hydrotrack/build/macos/Build/Intermediates.noindex/ExplicitPrecompiledModules/ColorSync-9ZZEG8Z8DDHVGCNJA91I792ZL.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/ColorSync.framework/Modules/module.modulemap \
+  /Users/nicolasbmafra/Documents/hydro/hydrotrack/build/macos/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-79SBLGVX6UBNDY2NIO09W3BM7.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/ImageIO.framework/Modules/module.modulemap \
+  /Users/nicolasbmafra/Documents/hydro/hydrotrack/build/macos/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-5BS69ZNHLX1A0LX9MZ24QWUXM.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/nicolasbmafra/Documents/hydro/hydrotrack/build/macos/Build/Intermediates.noindex/ExplicitPrecompiledModules/CUPS-5YFL5FSNA0DUV96O5Y2UHEZMY.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include/cups.modulemap

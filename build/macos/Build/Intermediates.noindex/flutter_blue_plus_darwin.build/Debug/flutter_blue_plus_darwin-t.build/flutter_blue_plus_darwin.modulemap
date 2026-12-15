@@ -1,0 +1,4 @@
+module flutter_blue_plus_darwin {
+umbrella "/Users/nicolasbmafra/Documents/hydro/hydrotrack/macos/Flutter/ephemeral/Packages/.packages/flutter_blue_plus_darwin-9.0.5/Sources/flutter_blue_plus_darwin/include"
+export *
+}

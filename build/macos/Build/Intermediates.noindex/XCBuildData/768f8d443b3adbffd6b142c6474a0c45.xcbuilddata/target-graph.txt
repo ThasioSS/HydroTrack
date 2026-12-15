@@ -1,0 +1,40 @@
+Target dependency graph (16 targets)
+Target 'Runner' in project 'Runner'
+➜ Explicit dependency on target 'Flutter Assemble' in project 'Runner'
+➜ Implicit dependency on target 'Pods-Runner' in project 'Pods' via file 'Pods_Runner.framework' in build phase 'Link Binary'
+➜ Explicit dependency on target 'FlutterGeneratedPluginSwiftPackage-product' in project 'FlutterGeneratedPluginSwiftPackage'
+Target 'FlutterGeneratedPluginSwiftPackage-product' in project 'FlutterGeneratedPluginSwiftPackage'
+➜ Explicit dependency on target 'FlutterGeneratedPluginSwiftPackage' in project 'FlutterGeneratedPluginSwiftPackage'
+➜ Explicit dependency on target 'device-info-plus-product' in project 'device_info_plus'
+➜ Explicit dependency on target 'flutter-blue-plus-darwin-product' in project 'flutter_blue_plus_darwin'
+➜ Explicit dependency on target 'shared-preferences-foundation-product' in project 'shared_preferences_foundation'
+➜ Explicit dependency on target 'FlutterFramework-product' in project 'FlutterFramework'
+Target 'FlutterGeneratedPluginSwiftPackage' in project 'FlutterGeneratedPluginSwiftPackage'
+➜ Explicit dependency on target 'device-info-plus-product' in project 'device_info_plus'
+➜ Explicit dependency on target 'flutter-blue-plus-darwin-product' in project 'flutter_blue_plus_darwin'
+➜ Explicit dependency on target 'shared-preferences-foundation-product' in project 'shared_preferences_foundation'
+➜ Explicit dependency on target 'FlutterFramework-product' in project 'FlutterFramework'
+Target 'shared-preferences-foundation-product' in project 'shared_preferences_foundation'
+➜ Explicit dependency on target 'shared_preferences_foundation' in project 'shared_preferences_foundation'
+➜ Explicit dependency on target 'shared_preferences_foundation_shared_preferences_foundation' in project 'shared_preferences_foundation'
+Target 'shared_preferences_foundation' in project 'shared_preferences_foundation'
+➜ Explicit dependency on target 'shared_preferences_foundation_shared_preferences_foundation' in project 'shared_preferences_foundation'
+Target 'shared_preferences_foundation_shared_preferences_foundation' in project 'shared_preferences_foundation' (no dependencies)
+Target 'flutter-blue-plus-darwin-product' in project 'flutter_blue_plus_darwin'
+➜ Explicit dependency on target 'flutter_blue_plus_darwin' in project 'flutter_blue_plus_darwin'
+Target 'flutter_blue_plus_darwin' in project 'flutter_blue_plus_darwin' (no dependencies)
+Target 'device-info-plus-product' in project 'device_info_plus'
+➜ Explicit dependency on target 'device_info_plus' in project 'device_info_plus'
+➜ Explicit dependency on target 'device_info_plus_device_info_plus' in project 'device_info_plus'
+➜ Explicit dependency on target 'FlutterFramework-product' in project 'FlutterFramework'
+Target 'device_info_plus' in project 'device_info_plus'
+➜ Explicit dependency on target 'device_info_plus_device_info_plus' in project 'device_info_plus'
+➜ Explicit dependency on target 'FlutterFramework-product' in project 'FlutterFramework'
+Target 'FlutterFramework-product' in project 'FlutterFramework'
+➜ Explicit dependency on target 'FlutterFramework' in project 'FlutterFramework'
+Target 'FlutterFramework' in project 'FlutterFramework' (no dependencies)
+Target 'device_info_plus_device_info_plus' in project 'device_info_plus' (no dependencies)
+Target 'Pods-Runner' in project 'Pods'
+➜ Explicit dependency on target 'FlutterMacOS' in project 'Pods'
+Target 'FlutterMacOS' in project 'Pods' (no dependencies)
+Target 'Flutter Assemble' in project 'Runner' (no dependencies)
